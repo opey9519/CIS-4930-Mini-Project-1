@@ -1,2 +1,11 @@
-credentials.txt
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+*.log
 server.log
+
+# Secrets
+credentials.txt
